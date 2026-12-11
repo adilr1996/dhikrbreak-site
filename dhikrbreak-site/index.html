@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhikr Break</title>
+<meta name="claude:search" content="The website for Dhikr Break, an iPhone app that pauses chosen apps at set times until the user takes a short moment of dhikr. A warm cream and pine-green landing page with a mihrab arch, app screenshots, how it works, privacy, pricing and links to support and the privacy policy. A one-page app marketing site.">
+<meta name="description" content="Dhikr Break pauses your distracting apps at set times, until you take a short moment of dhikr. No account, no ads, no tracking.">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<style>
+/* VOICE  occasion, hushed: a quiet, sunlit room
+   IDEA   a mihrab niche with warm light inside, the app's own mark
+   PICTURE the Today screen standing inside a large pine-teal arch, glowing
+   COLOUR cream canvas, pine teal ink-accent, brass for light only; night = the app's sanctuary blue-charcoal
+   TYPE   Spectral for headlines and reading, Hanken Grotesk for UI and body
+   LAYOUT laptop: title column left, arch right bleeding to the band's foot; phone: title, arch, button */
+@font-face{font-family:Spectral;font-weight:400;font-style:normal;font-display:swap;src:url(fonts/Spectral-Regular.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-weight:500;font-style:normal;font-display:swap;src:url(fonts/Spectral-Medium.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-weight:400;font-style:italic;font-display:swap;src:url(fonts/Spectral-Italic.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:100 900;font-display:swap;src:url(fonts/HankenGrotesk.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#F3ECDD,#262E37);--bg2:light-dark(#ECE1CF,#2E3842);--card:light-dark(#FDFBF6,#33404B);--ink:light-dark(#2C2823,#EDE6D8);--soft:light-dark(#5E564B,#CFC6B5);--teal:light-dark(#1E5A4D,#8CC2B2);--deep:light-dark(#143F35,#1B2229);--brass:#BE9F62;--line:light-dark(#E2DDD2,#46545F)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+a{color:var(--teal)}
+img{max-width:100%;height:auto;display:block}
+.band{padding:clamp(40px,6vw,96px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.phone{border:6px solid #1F1C19;border-radius:38px;overflow:hidden;background:#1F1C19;box-shadow:0 24px 48px -20px rgba(44,40,35,.45)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--teal);color:light-dark(#fff,#1B2229);font-weight:600;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding:18px max(5vw,16px);max-width:1280px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-family:Spectral,Georgia,serif;font-size:21px;font-weight:500;color:var(--ink);text-decoration:none;margin-right:auto}
+.brand img{width:36px;height:36px;border-radius:9px}
+.nav a.l{color:var(--soft);text-decoration:none;font-size:16px;padding:10px 0}
+.nav a.l:hover{color:var(--ink)}
+@media(max-width:520px){.nav a.hw{display:none}}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:end;max-width:1180px;margin:0 auto;padding:clamp(16px,4vw,48px) max(5vw,16px) 0}
+.hero .t{align-self:center;padding-bottom:clamp(24px,5vw,80px)}
+.eyebrow{font-family:Spectral,Georgia,serif;font-style:italic;font-size:21px;color:var(--soft);margin:0 0 14px}
+.hero h1{font-size:clamp(42px,6vw,66px)}
+.hero p.sub{font-size:19px;color:var(--soft);max-width:30em;margin:20px 0 28px}
+.soon{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.soon small{font-size:15px;color:var(--soft)}
+.niche{position:relative;aspect-ratio:10/11;max-height:640px;width:100%;margin-left:auto}
+.niche svg{position:absolute;inset:0;width:100%;height:100%}
+.niche .phone{position:absolute;left:50%;bottom:0;width:44%;transform:translateX(-50%);border-bottom:0;border-radius:38px 38px 0 0;aspect-ratio:1320/2400}
+.niche .phone img{width:100%}
+.glow{animation:breathe 10s ease-in-out infinite;transform-origin:50% 44%}
+@keyframes breathe{50%{opacity:.75;transform:scale(1.05)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;color:var(--soft);font-size:15px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hero .t{padding-bottom:8px}.niche{max-width:520px;margin:0 auto}}
+</style>
+<header class="nav">
+  <a class="brand" href="./"><img src="img/icon-180.png" alt="">Dhikr Break</a>
+  <a class="l hw" href="#how">How it works</a>
+  <a class="l" href="#privacy">Privacy</a>
+  <a class="l" href="support.html">Support</a>
+</header>
+
+<section class="hero">
+  <div class="t">
+    <p class="eyebrow">Your phone has come between you and Allah.</p>
+    <h1>Less scrolling.<br>More remembrance.</h1>
+    <p class="sub">Dhikr Break pauses your distracting apps at set times, until you take a short moment of dhikr. Then they open again.</p>
+    <div class="soon">
+      <span class="btn" aria-disabled="true">Coming soon to the App Store</span>
+      <small>For iPhone</small>
+    </div>
+    <div class="chips"><span>No account</span><span>No ads</span><span>No tracking</span><span>Gentle by design</span></div>
+  </div>
+  <div class="niche">
+    <svg viewBox="0 0 1000 1100" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <defs>
+        <radialGradient id="lt" cx="50%" cy="42%" r="50%"><stop offset="0" stop-color="#F7D58A" stop-opacity=".95"/><stop offset=".45" stop-color="#E9B95E" stop-opacity=".45"/><stop offset="1" stop-color="#E9B95E" stop-opacity="0"/></radialGradient>
+        <linearGradient id="in" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E5A4D"/><stop offset="1" stop-color="#143F35"/></linearGradient>
+      </defs>
+      <path d="M90 1100V500C90 290 290 160 500 60C710 160 910 290 910 500V1100" fill="none" stroke="var(--teal)" stroke-width="16"/>
+      <path d="M150 1100V510C150 330 320 220 500 132C680 220 850 330 850 510V1100Z" fill="url(#in)"/>
+      <path d="M150 1100V510C150 330 320 220 500 132" fill="none" stroke="#BE9F62" stroke-opacity=".55" stroke-width="3"/>
+      <ellipse class="glow" cx="500" cy="480" rx="420" ry="420" fill="url(#lt)"/>
+    </svg>
+    <div class="phone"><img src="img/01-today-paused.jpg" alt="The Today screen in Dhikr Break, showing a warm light, 11 days of remembrance, and the message: Your apps are paused. A button reads Take a moment." width="660" height="1434"></div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--card);border-top:1px solid var(--line)}
+.how h2{font-size:clamp(32px,4.2vw,46px);max-width:16em}
+.how p.lead{color:var(--soft);font-size:18px;max-width:36em;margin:14px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.6vw,36px);margin-top:clamp(28px,4vw,52px);list-style:none;padding:0}
+.steps li{display:flex;flex-direction:column;gap:16px}
+.steps .phone{border-radius:30px;border-width:5px}
+.steps h3{font-size:23px}
+.steps p{margin:6px 0 0;color:var(--soft);font-size:16px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:8px}.steps li{flex:0 0 74%;scroll-snap-align:start}}
+</style>
+<section class="band how" id="how">
+  <div class="wrap">
+    <h2>Pick the apps. Pick the times.</h2>
+    <p class="lead">Choose the apps that pull you in and up to seven moments a day. Between moments, your apps work as normal.</p>
+    <ol class="steps">
+      <li><div class="phone"><img src="img/02-settings-moments.jpg" alt="Settings showing four daily moments: morning, midday, afternoon and evening." width="660" height="1434"></div><div><h3>Set your moments</h3><p>Morning, midday, evening, whatever suits your day. Change them anytime.</p></div></li>
+      <li><div class="phone"><img src="img/03-guided-fatiha.jpg" alt="A guided moment showing Surah Al-Fatihah in Arabic with an English translation on a dark background." width="660" height="1434"></div><div><h3>Take a moment of dhikr</h3><p>A short guided passage of the Quran in Arabic and English, or a quiet moment on your own.</p></div></li>
+      <li><div class="phone"><img src="img/06-feeling.jpg" alt="A check-in asking: How are you doing right now? with a slider of faces." width="660" height="1434"></div><div><h3>Check in with your heart</h3><p>Two quick questions: how you're doing, and how close you feel to Allah.</p></div></li>
+      <li><div class="phone"><img src="img/10-reflections-list.jpg" alt="A list of short written reflections from recent evenings." width="660" height="1434"></div><div><h3>Reflect, then recap</h3><p>A line or two each night. Every Friday, a short look back at your week.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.calm{background:var(--deep);color:#EDE6D8}
+.calm .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,80px);align-items:center}
+.calm h2{font-size:clamp(34px,4.6vw,52px);color:#F3ECDD}
+.calm ul{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:22px}
+.calm li{padding-left:28px;position:relative}
+.calm li::before{content:"";position:absolute;left:0;top:.5em;width:12px;height:12px;border-radius:50%;background:radial-gradient(#F7D58A,#BE9F62);box-shadow:0 0 14px #E9B95E}
+.calm li b{display:block;font-family:Spectral,Georgia,serif;font-weight:500;font-size:22px;color:#F3ECDD}
+.calm li span{color:#CFC6B5}
+.calm .phone{max-width:300px;margin:0 auto;border-color:#0E1418}
+@media(max-width:820px){.calm .wrap{grid-template-columns:minmax(0,1fr)}.calm .phone{max-width:260px}}
+</style>
+<section class="band calm">
+  <div class="wrap">
+    <div>
+      <h2>A break, not a lock.</h2>
+      <ul>
+        <li><b>You keep your apps.</b><span>Nothing to delete. They pause at your moments, then open again until the next one.</span></li>
+        <li><b>A few pauses a day, not a gate on every tap.</b><span>You decide when. Dhikr Break stays out of the way the rest of the time.</span></li>
+        <li><b>Nothing to lose when you miss a day.</b><span>Your journey simply grows when you return. No scores, no shame.</span></li>
+      </ul>
+    </div>
+    <div class="phone"><img src="img/09-journey.jpg" alt="The Journey screen: a grid of warm squares, one for each day with a moment, and gentle charts of closeness and feeling." width="660" height="1434"></div>
+  </div>
+</section>
+
+<style>
+.priv .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,80px)}
+.priv h2{font-size:clamp(32px,4.2vw,46px)}
+.priv p{color:var(--soft);font-size:18px;margin:16px 0 0}
+.priv ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.priv li{padding:16px 0;border-bottom:1px solid var(--line)}
+@media(max-width:720px){.priv .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band priv" id="privacy">
+  <div class="wrap">
+    <div>
+      <h2>What you write stays on your iPhone.</h2>
+      <p>Dhikr Break has no server and works fully offline. <a href="privacy.html">Read the privacy policy</a>.</p>
+    </div>
+    <ul>
+      <li>No account, no ads, no analytics and no tracking.</li>
+      <li>Your moment times, check-ins and reflections are never sent to us or anyone else.</li>
+      <li>We can't see which apps you pause. Apple's Screen Time keeps that private, even from us.</li>
+      <li>The only copy off your phone is your own iCloud backup, if you have it turned on.</li>
+      <li>Apple handles every purchase. We never see your payment details.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.price{background:var(--bg2)}
+.price .wrap{text-align:left}
+.price h2{font-size:clamp(32px,4.2vw,46px)}
+.price p.lead{color:var(--soft);font-size:18px;margin:14px 0 0}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px;max-width:760px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.plan h3{font-size:24px}
+.plan .amt{font-family:Spectral,Georgia,serif;font-size:40px;margin:10px 0 4px;white-space:nowrap}
+.plan .amt small{font-size:17px;color:var(--soft)}
+.plan p{margin:0;color:var(--soft);font-size:16px}
+.plan.best{border:2px solid var(--teal)}
+@media(max-width:560px){.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band price">
+  <div class="wrap">
+    <h2>Your first moment is free.</h2>
+    <p class="lead">After that, choose a plan. Cancel anytime in your Apple Account settings.</p>
+    <div class="plans">
+      <div class="plan best"><h3>Annual</h3><div class="amt">$29.99 <small>a year</small></div><p>Starts with a 7-day free trial. About $2.50 a month.</p></div>
+      <div class="plan"><h3>Monthly</h3><div class="amt">$4.99 <small>a month</small></div><p>No trial. Billed monthly.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.end{text-align:left}
+.end .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.end h2{font-size:clamp(30px,4vw,44px);max-width:14em}
+.foot{border-top:1px solid var(--line);padding:28px max(5vw,16px) 40px;font-size:15px;color:var(--soft)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}
+.foot a{color:var(--soft);padding:8px 0}
+.foot .c{margin-left:auto}
+@media(max-width:600px){.foot .c{margin-left:0;width:100%}}
+</style>
+<section class="band end">
+  <div class="wrap">
+    <h2>Coming soon to the App Store.</h2>
+    <p>Questions or ideas? Write to <a href="mailto:hello@dhikrbreak.com">hello@dhikrbreak.com</a></p>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap">
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a>
+    <span>hello@dhikrbreak.com</span>
+    <span class="c">© 2026 Dhikr Break. An independent app.</span>
+  </div>
+</footer>
+</body>
+</html>
